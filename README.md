@@ -39,6 +39,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1402-reducing-dishes](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/1402-reducing-dishes) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 | [1851-minimum-interval-to-include-each-query](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/1851-minimum-interval-to-include-each-query) |
 | [1854-maximum-population-year](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/1854-maximum-population-year) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -117,6 +118,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0983-minimum-cost-for-tickets](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/0983-minimum-cost-for-tickets) |
 | [1402-reducing-dishes](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/1402-reducing-dishes) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 | [2901-longest-unequal-adjacent-groups-subsequence-ii](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/2901-longest-unequal-adjacent-groups-subsequence-ii) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3665-twisted-mirror-path-count](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/3665-twisted-mirror-path-count) |
@@ -384,6 +386,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0074-search-a-2d-matrix](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/0074-search-a-2d-matrix) |
 | [0287-find-the-duplicate-number](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/0287-find-the-duplicate-number) |
 | [1201-ugly-number-iii](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/1201-ugly-number-iii) |
+| [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 | [1851-minimum-interval-to-include-each-query](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/1851-minimum-interval-to-include-each-query) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3312-sorted-gcd-pair-queries](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/3312-sorted-gcd-pair-queries) |
@@ -423,6 +426,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1402-reducing-dishes](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/1402-reducing-dishes) |
+| [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Divide and Conquer
