@@ -54,6 +54,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2467-most-profitable-path-in-a-tree](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/2467-most-profitable-path-in-a-tree) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2901-longest-unequal-adjacent-groups-subsequence-ii](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/2901-longest-unequal-adjacent-groups-subsequence-ii) |
+| [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3312-sorted-gcd-pair-queries](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/3312-sorted-gcd-pair-queries) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
@@ -128,6 +129,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 | [2901-longest-unequal-adjacent-groups-subsequence-ii](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/2901-longest-unequal-adjacent-groups-subsequence-ii) |
+| [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3665-twisted-mirror-path-count](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/3665-twisted-mirror-path-count) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -589,4 +591,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0375-guess-number-higher-or-lower-ii](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/0375-guess-number-higher-or-lower-ii) |
+## Knapsack Problem
+|  |
+| ------- |
+| [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
 <!---LeetCode Topics End-->
