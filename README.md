@@ -56,6 +56,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2901-longest-unequal-adjacent-groups-subsequence-ii](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/2901-longest-unequal-adjacent-groups-subsequence-ii) |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
+| [2971-find-polygon-with-the-largest-perimeter](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/2971-find-polygon-with-the-largest-perimeter) |
 | [3312-sorted-gcd-pair-queries](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/3312-sorted-gcd-pair-queries) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/3501-maximize-active-section-with-trade-ii) |
@@ -213,6 +214,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1851-minimum-interval-to-include-each-query](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/1851-minimum-interval-to-include-each-query) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2971-find-polygon-with-the-largest-perimeter](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/2971-find-polygon-with-the-largest-perimeter) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/3867-sum-of-gcd-of-formed-pairs) |
@@ -432,6 +434,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0930-binary-subarrays-with-sum](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/0930-binary-subarrays-with-sum) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/1248-count-number-of-nice-subarrays) |
 | [1854-maximum-population-year](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/1854-maximum-population-year) |
+| [2971-find-polygon-with-the-largest-perimeter](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/2971-find-polygon-with-the-largest-perimeter) |
 | [3312-sorted-gcd-pair-queries](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/3312-sorted-gcd-pair-queries) |
 ## Monotonic Stack
 |  |
@@ -460,6 +463,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1402-reducing-dishes](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/1402-reducing-dishes) |
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 | [2366-minimum-replacements-to-sort-the-array](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/2366-minimum-replacements-to-sort-the-array) |
+| [2971-find-polygon-with-the-largest-perimeter](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/2971-find-polygon-with-the-largest-perimeter) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Divide and Conquer
@@ -604,4 +608,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
+## Polygons
+|  |
+| ------- |
+| [2971-find-polygon-with-the-largest-perimeter](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/2971-find-polygon-with-the-largest-perimeter) |
 <!---LeetCode Topics End-->
