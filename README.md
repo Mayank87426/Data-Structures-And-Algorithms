@@ -25,6 +25,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0721-accounts-merge](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/0721-accounts-merge) |
 | [0735-asteroid-collision](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/0735-asteroid-collision) |
 | [0740-delete-and-earn](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/0740-delete-and-earn) |
+| [0775-global-and-local-inversions](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/0775-global-and-local-inversions) |
 | [0795-number-of-subarrays-with-bounded-maximum](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/0795-number-of-subarrays-with-bounded-maximum) |
 | [0823-binary-trees-with-factors](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/0823-binary-trees-with-factors) |
 | [0827-making-a-large-island](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/0827-making-a-large-island) |
@@ -242,6 +243,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0279-perfect-squares](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/0279-perfect-squares) |
 | [0375-guess-number-higher-or-lower-ii](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/0375-guess-number-higher-or-lower-ii) |
 | [0486-predict-the-winner](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/0486-predict-the-winner) |
+| [0775-global-and-local-inversions](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/0775-global-and-local-inversions) |
 | [1201-ugly-number-iii](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/1201-ugly-number-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/1248-count-number-of-nice-subarrays) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
