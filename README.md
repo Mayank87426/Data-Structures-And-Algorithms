@@ -75,6 +75,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3886-sum-of-sortable-integers](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/3886-sum-of-sortable-integers) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 | [3979-maximum-valid-pair-sum](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/3979-maximum-valid-pair-sum) |
+| [4062-transform-array-using-pair-operations](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/4062-transform-array-using-pair-operations) |
 ## Hash Table
 |  |
 | ------- |
@@ -620,4 +621,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [2971-find-polygon-with-the-largest-perimeter](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/2971-find-polygon-with-the-largest-perimeter) |
+## Brainteaser
+|  |
+| ------- |
+| [4062-transform-array-using-pair-operations](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/4062-transform-array-using-pair-operations) |
 <!---LeetCode Topics End-->
