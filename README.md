@@ -25,6 +25,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0721-accounts-merge](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/0721-accounts-merge) |
 | [0735-asteroid-collision](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/0735-asteroid-collision) |
 | [0740-delete-and-earn](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/0740-delete-and-earn) |
+| [0795-number-of-subarrays-with-bounded-maximum](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/0795-number-of-subarrays-with-bounded-maximum) |
 | [0823-binary-trees-with-factors](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/0823-binary-trees-with-factors) |
 | [0827-making-a-large-island](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/0827-making-a-large-island) |
 | [0851-loud-and-rich](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/0851-loud-and-rich) |
@@ -318,6 +319,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0287-find-the-duplicate-number](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/0287-find-the-duplicate-number) |
 | [0295-find-median-from-data-stream](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/0295-find-median-from-data-stream) |
 | [0567-permutation-in-string](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/0567-permutation-in-string) |
+| [0795-number-of-subarrays-with-bounded-maximum](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/0795-number-of-subarrays-with-bounded-maximum) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Depth-First Search
 |  |
