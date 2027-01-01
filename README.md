@@ -428,6 +428,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/0074-search-a-2d-matrix) |
+| [0278-first-bad-version](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/0287-find-the-duplicate-number) |
 | [1201-ugly-number-iii](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/1201-ugly-number-iii) |
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
@@ -629,4 +630,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [4062-transform-array-using-pair-operations](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/4062-transform-array-using-pair-operations) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
