@@ -96,6 +96,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1311-get-watched-videos-by-your-friends](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/1311-get-watched-videos-by-your-friends) |
 | [1338-reduce-array-size-to-the-half](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/1338-reduce-array-size-to-the-half) |
 | [1519-number-of-nodes-in-the-sub-tree-with-the-same-label](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/1519-number-of-nodes-in-the-sub-tree-with-the-same-label) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/1796-second-largest-digit-in-a-string) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3153-sum-of-digit-differences-of-all-pairs](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/3153-sum-of-digit-differences-of-all-pairs) |
@@ -175,6 +176,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1021-remove-outermost-parentheses](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/1021-remove-outermost-parentheses) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1745-palindrome-partitioning-iv](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/1745-palindrome-partitioning-iv) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/1796-second-largest-digit-in-a-string) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2901-longest-unequal-adjacent-groups-subsequence-ii](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/2901-longest-unequal-adjacent-groups-subsequence-ii) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/Mayank87426/Data-Structures-And-Algorithms/tree/master/3499-maximize-active-section-with-trade-i) |
